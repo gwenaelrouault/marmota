@@ -1,0 +1,113 @@
+
+# ==============================
+# CMake
+# ==============================
+
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Generated CMake files
+*.cmake.user
+*.dir/
+
+# ==============================
+# Compiled files
+# ==============================
+
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Debug symbols
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+
+# ==============================
+# IDEs / Editors
+# ==============================
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj*
+*.user
+*.suo
+*.userosscache
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Xcode
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+
+# ==============================
+# Tests / Coverage
+# ==============================
+
+Testing/
+coverage/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+*.info
+
+# ==============================
+# Package managers
+# ==============================
+
+# Conan
+.conan/
+conanbuild/
+conaninfo.txt
+graph_info.json
+
+# vcpkg
+vcpkg_installed/
+
+# ==============================
+# Temporary files
+# ==============================
+
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
