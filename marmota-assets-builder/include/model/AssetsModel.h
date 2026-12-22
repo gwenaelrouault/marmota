@@ -10,7 +10,7 @@ using namespace std;
 
 class AssetsModel {
     public:
-    AssetsModel();
+    AssetsModel(const string& db_name, int count_assets);
     ~AssetsModel();
 
     void info(const string& msg);

@@ -22,6 +22,7 @@ public:
 private:
     shared_ptr<AssetsModel> _model;
     shared_ptr<ftxui::App> _app;
+    unique_ptr<SpriteSheet> _spriteSheet;
 
     void build_sprite(const fs::path &asset);
     void parse_spritesheet(const fs::path &asset_img, const fs::path &ase_spritesheet);

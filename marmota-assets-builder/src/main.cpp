@@ -23,6 +23,7 @@ using namespace std::chrono_literals;
 
 
 int main(int argc, char **argv) {
+    string db_name;
     vector<fs::path> assets;
     cxxopts::Options options("marmota-assets-builder", "Marmota database generator ");
     options.add_options()("i,input", "Input filename or folder", cxxopts::value<std::string>())("o,output", "Output DB filename", cxxopts::value<std::string>());
@@ -45,7 +46,13 @@ int main(int argc, char **argv) {
             return 1;
         }
     }
-    auto model = make_shared<AssetsModel>();
+    if (result.count("output")) {
+        db_name = result["output"].as<std::string>();
+    }
+    else {
+        return 1;
+    }
+    auto model = make_shared<AssetsModel>(db_name, assets.size());
     MarmotaAssetsBuilder assets_builder(assets, model);
     return assets_builder.display();
 }

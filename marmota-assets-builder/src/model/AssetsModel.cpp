@@ -1,9 +1,14 @@
 #include "AssetsModel.h"
 
-AssetsModel::AssetsModel() : _db(nullptr) {
+#include "marmota_assets_db_writer.h"
+
+AssetsModel::AssetsModel(const string& db_name, int count_assets) : _db(nullptr) {
+    marmota_open_db_w(db_name.c_str(), count_assets, &_db);
 }
 
-AssetsModel::~AssetsModel() = default;
+AssetsModel::~AssetsModel() {
+    marmota_close_db(_db);
+}
 
 void AssetsModel::info(const string &msg) {
     _mutex.lock();

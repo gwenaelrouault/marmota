@@ -51,6 +51,12 @@ int marmota_open_db_w(const char *db_filename, int nb_sprites, MarmotaAssetsData
     return ret;
 }
 
-MarmotaAssetsDatabase *marmota_create_sprite(MarmotaAssetsDatabase *db, const char *sprite_name) {
-    return NULL;
+
+
+int marmota_create_sprite(MarmotaAssetsDatabase *db, const char *sprite_name) {
+    return MARMOTA_DB_OK;
+}
+
+int marmota_create_sprite_state(MarmotaAssetsDatabase *db, int sprite_id, const char *state_name) {
+    return MARMOTA_DB_OK;
 }

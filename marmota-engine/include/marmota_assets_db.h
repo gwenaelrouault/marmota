@@ -13,11 +13,11 @@ extern "C" {
 #endif
 
 #define MARMOTA_DB_OK               0
-#define MARMOTA_DB_MEMORY_ERROR     1
-#define MARMOTA_DB_OPEN_ERROR       2
-#define MARMOTA_DB_OPEN_TBL_ERROR   3
-#define MARMOTA_DB_QUERY_ERROR      4
-#define MARMOTA_DB_NOT_EXISTS       5
+#define MARMOTA_DB_MEMORY_ERROR     (-1)
+#define MARMOTA_DB_OPEN_ERROR       (-2)
+#define MARMOTA_DB_OPEN_TBL_ERROR   (-3)
+#define MARMOTA_DB_QUERY_ERROR      (-4)
+#define MARMOTA_DB_NOT_EXISTS       (-5)
 
 typedef struct 
 {
